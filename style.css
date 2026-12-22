@@ -550,3 +550,47 @@ nav a:hover::after,nav a:focus-visible::after{right:0}
   .archive-panel,.achievement-card,.squad-member,.term-window{box-shadow:none;break-inside:avoid}
   a{color:#111;text-decoration:underline}
 }
+
+
+/* Mobile layout fixes: prevent horizontal overflow and keep content readable */
+@media(max-width:640px){
+  html,body{max-width:100%;overflow-x:hidden}
+  .wrap{width:calc(100% - 1.25rem);min-width:0}
+  .header-inner{align-items:stretch}
+  .wordmark{min-width:0;max-width:100%;overflow-wrap:anywhere}
+  nav{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.25rem .4rem;overflow:visible}
+  nav a{min-width:0;text-align:center;padding:.45rem .2rem;border:1px solid var(--line);border-radius:4px;font-size:.7rem}
+  nav a::after{display:none}
+  .squad-hero{grid-template-columns:minmax(0,1fr) 76px;align-items:start;gap:.75rem}
+  .squad-hero-copy,.squad-hero-logo{min-width:0}
+  .squad-hero-logo{width:76px}
+  .squad-hero-logo img{width:76px;height:76px;object-fit:contain}
+  .squad-hero-copy>p{overflow-wrap:anywhere}
+  .page-intro h1{font-size:clamp(2rem,10vw,2.65rem)}
+  .archive-panel{min-width:0;padding:.75rem}
+  .archive-top{align-items:flex-start}
+  .archive-top span{max-width:100%;overflow-wrap:anywhere}
+  .squad-feature{min-width:0;grid-template-columns:minmax(0,1fr)}
+  .squad-feature>div:last-child{min-width:0}
+  .squad-feature h2,.squad-member h3,.achievement-copy h3{overflow-wrap:anywhere}
+  .squad-members,.squad-values,.achievement-grid{grid-template-columns:minmax(0,1fr);min-width:0}
+  .squad-member,.achievement-card{min-width:0;width:100%}
+  .member-photo{width:100%}
+  .collaborator-grid{grid-template-columns:minmax(0,1fr)}
+  .stat-row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+  .stat{min-width:0}
+  .social-links{flex-wrap:wrap}
+  .term-window,.term-body,.contact-lines{min-width:0;max-width:100%}
+  .contact-lines{overflow-wrap:anywhere;word-break:break-word}
+  .contact-lines .inline-link{overflow-wrap:anywhere;word-break:break-word}
+  .button{max-width:100%;white-space:normal;text-align:center}
+}
+@media(max-width:380px){
+  .squad-hero{grid-template-columns:minmax(0,1fr) 60px}
+  .squad-hero-logo,.squad-hero-logo img{width:60px}
+  .page-intro{padding-top:2rem}
+  .archive-top{flex-direction:column;gap:.25rem}
+  .stat{padding:.5rem}
+  .stat-label{font-size:.6rem}
+  .term-body{padding:.8rem}
+}
