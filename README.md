@@ -39,6 +39,7 @@ These are learning areas, not a claim that every member specialises in each disc
 | cruXipher CTZF | 2026 | **80th / 389 teams** ([CTFtime](https://ctftime.org/event/3369)) |
 | CREST CTF 2.0 | 2026 | **98th / 300 teams** ([CTFtime](https://ctftime.org/event/3477)) |
 | HI Cyber Con 2026 CTF | 2026 | **385th place** ([CTFtime](https://ctftime.org/event/3460)) |
+| BSides Algiers 2026 | 2026 | **53rd / 293 teams** |
 
 We update this section as the team takes part in more events. Placements are recorded as reported for each competition.
 
@@ -51,7 +52,7 @@ We update this section as the team takes part in more events. Placements are rec
 
 ## Website
 
-The repository contains the source for the Z-Society team website. Its interface intentionally follows the terminal-inspired visual language of the [Jixsaw portfolio squad page](https://jixsaw79.github.io/squad/), including the dark purple palette, DM Mono and Manrope typography, command-line navigation, dossier-style team panel, and terminal collaboration window.
+The repository contains the source for the [Z-Society team website](https://jixsaw79.github.io/Z-Society/). Its interface uses a terminal-inspired dark theme, DM Mono and Manrope typography, command-line navigation, and team-focused sections.
 
 ### Run locally
 
